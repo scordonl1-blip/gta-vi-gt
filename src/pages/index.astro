@@ -1,0 +1,469 @@
+---
+import Layout from '../layouts/Layout.astro';
+import LogoVI from "../assets/logo-vi.svg";
+import PlayButtonIcon from "../assets/play-button.svg";
+import LogoCutted from "../assets/logo-cutted.svg";
+import LogoGTApurple from "../assets/gta-logo-purple.jpeg";
+import Logops5 from "../assets/ps5.svg";
+import Logoxbox from "../assets/xbox.svg";
+import mivideo from "../assets/video.mp4";
+import Jason from "../assets/Jason_01.jpeg";
+import Jason1 from "../assets/Jason_02.jpeg";
+import Jason2 from "../assets/Jason_03.jpeg";
+import Jason3 from "../assets/Jason_04.jpeg";
+import Jason4 from "../assets/Jason_05.jpeg";
+import Jason5 from "../assets/Jason_06.jpeg";
+import Lucia1 from "../assets/Lucia_01.jpeg";
+import Lucia2 from "../assets/Lucia_02.jpeg";
+import Lucia3 from "../assets/Lucia_03.jpeg";
+
+---
+
+<Layout>
+  <!-- Mascara hero -->
+  <div id="logo-mask" class="fixed top-0 w-full h-screen">
+    <section>
+      <picture id="hero-key" class="h-screen scale-125 block overflow-hidden absolute">
+        <img
+          id="hero-key-logo"
+          src="/hero-key-logo.webp"
+          class="absolute w-full h-full object-cover"
+        />
+        <img
+          id="hero-key-background"
+          src="/hero-key-background.webp"
+          class="w-full h-full object-cover"
+        />
+      </picture>
+    </section>
+  </div>
+  <div
+  id="video-overlay"
+  class="fixed inset-0 bg-black opacity-0 z-10 pointer-events-none"
+  ></div>
+  <video
+  id="hero-video"
+  src={mivideo}
+  muted
+  loop
+  playsinline
+  preload="auto"
+  class="fixed top-0 left-0 w-full h-screen object-cover opacity-0 z-0 pointer-events-none"
+  ></video>
+
+  <div class="fixed flex flex-col items-center justify-between h-screen px-20 py-16 w-full">
+    <header class="flex justify-between w-full">
+      <LogoVI class="size-11 text-white hover:text-yellow-100 transition-colors duration-500 cursor-pointer"/>
+    </header>
+    <img
+    id="gta-logo-purple"
+    src={LogoGTApurple.src}
+    alt="GTA Logo Purple"
+    class="absolute top-[15%] left-1/2 -translate-x-1/2  w-[200px] h-auto z-90 opacity-0 pointer-events-none"
+    />
+    <img
+    id="ps5-logo"
+    src={Logops5.src}
+    alt="ps5 logo"
+    class="absolute bottom-10 left-1/2 -translate-x-[125%] w-32 z-50 invert opacity-0 hover:opacity-100
+    transition-opacity duration-500"
+    />
+    <img 
+    id="xbox-logo"
+    src={Logoxbox.src}
+     alt="xbox logo"
+     class="absolute bottom-12 left-1/2 -translate-x-0.5 w-32 z-50 invert opacity-0 hover:opacity-100
+     transition-opacity duration-500"
+     />
+     <p
+     style="font-family:'GTANarrow', sans-seerif;"
+     class="absolute bottom-24 left-1/2 -translate-x-1/2 text-6xl font-bold uppercase text-center leading-tight
+     tracking-[0.1em] opacity-0 z-50 pointer-events-none text-gradient-rockstar"
+     id="coming-text"
+     >
+     Disponible<abr />
+     el 19 de Noviembre <br />
+     de 2026
+    </p>
+
+  </p>
+  <div
+  id="history-slide"
+  class="inset-0 flex flex-col items-start justify-center px-25 opacity-0 pointer-events-none z-40"
+  >
+  <h1
+  style="font-family:'GTA',sans-serif;"
+  class="text-7xl md:text-4xl font-black uppercase
+  italic tracking-tighter mb-6 bg-clip-text text-transparent bg-gradient-to-r from-[#FF2D7D] to-[#7d225e]"
+  >
+  BIce City, EE. UU.
+</h1>
+<p
+style="font-family:'GTA',sans-serif;"
+class="text-2xl md:text-1xl font-bold leading-tight max-w-1xl bg-clip-text text-transparent
+bg-gradient-to-r from-[#FF2D7D] via-[#ca2f6f] to-[#7d225e]"
+>
+Jason y Lucia siempre han sabido que las cartas estaban en su <br />
+contra, pero cuando un golpe que parecia fàcil sale mal, se ven <br />
+atrapados en el lado màs oscuro del lugar màs soleado de America, <br />
+en medio de una conspiraciòn criminal que se extiende por todo el <br />
+estado de Leonida y obligados a depender màs que nunca el uno del <br />
+otro si quieren salir con vida
+</p>
+  </div>
+
+
+    <button class="inset-0 m-auto cursor-pointer inline-block">
+      <PlayButtonIcon
+        id="hero-play-button"
+        class="text-white m-auto size-26 mt-15 backdrop-blur-3xl rounded-full hover:scale-120 transition-transform duration-500"
+      />
+    </button>
+
+    <footer id="hero-footer" class="absolute bottom-0 m-auto">
+      <LogoCutted class="text-white w-32 drop-shadow-[0_0_2px_rgba(255,255,255,.5),0_0_8px_#000]" />
+      <span 
+        class="absolute uppercase tracking-[6px] whitespace-nowrap text-center top-[51px] font-medium text-lg left-1/2 -translate-x-1/2"
+        style="text-shadow: 0 0 2px rgba(255,255,255,.5), 0 0 8px #000;"
+      > 
+        VER EL TRAILER
+      </span>
+    </footer>
+
+  <div 
+  class="absolute inset-0 flex items-center justify-center z-1000 pointer-events-none">
+
+
+<div
+id="page-jason"
+class="flex flex-col items-start justify-center px-5 md:px-20 text-left text-white
+opacity-0 max-w-4xl mx-auto w-full gap-6">
+
+<h1 class="text-4xl md:text-6xl font-black tracking-tighter text-amber-100 uppercase">
+  Jason Duval
+</h1>
+<p class="text-2xl md:text-4xl font-extrabold leading-tight text-[#DCCDDB]">
+  Jason quiere <br />
+  una vida facil <br />
+  pero las cosas <br/>
+  no hacen màs <br />
+  que complicarse.
+</p>
+
+<p class="text-xl md:text-2xl leading-relaxed text-zinc-300 font-medium max-w-2xl">
+  Jason se crio rodeado de <br />
+  estafadores y delincuentes. Tras <br />
+  un tiempo en el ejercito <br />
+  intentando dejar atras su <br />
+  adolescencia problematica, <br />
+  acabò en los cayos haciendo lo <br />
+  que mejor sabe: Trabajar para <br />
+  narcotraficantes de la zona <br />
+  Quizas haya llegado el momento <br />
+  de probar algo nuevo 
+
+</p>
+</div>
+  </div>
+  
+ 
+
+  <img
+  id="Duval01"
+  src={Jason1.src}
+  alt="Jason_D1"
+  class="absolute bottom-[-80%] left-[59%] w-[500px] md:w-[600px] lg:w-[500px]
+  h-auto z-90 opacity-0 pointer-events-none"
+  />
+
+  <img
+  id="Duval02"
+  src={Jason2.src}
+  alt="Jason_D2"
+  class="absolute bottom-[-110%] left-[15%] w-[500px] md:w-[600px] lg:w-[500px]
+  h-auto z-90 opacity-0 pointer-events-none"
+/>
+
+<img
+id="Duval03"
+src={Jason3.src}
+alt="Jason_D3"
+class="absolute bottom-[-60%] left-[5%] w-[500px] md:w-[600px] lg:w-[600px] h-auto 
+z-90 opacity-0 pointer-events-none"
+/>
+
+  <img
+  id="Duval04"
+  src={Jason4.src}
+  alt="Jason_D4"
+  class="absolute bottom-[-135%] left-[55%] w-[500px] md:w-[600px] lg:w-[500px]
+  h-auto z-90 opacity-0 pointer-events-none"
+  />
+
+  <img
+  id="Duval05"
+  src={Jason5.src}
+  alt="Jason_D5"
+  class="absolute bottom-[-140%] left-[13%] w-[500px] md:w-[600px] lg:w-[500px]
+  h-auto z-90 opacity-0 pointer-events-none"
+  />
+
+  
+
+  <img
+  id="Caminos02"
+  src={Lucia2.src}
+  alt="Lucia_02"
+  class="absolute bottom-[-90%] left-[55%] w-[500px] md:w-[600px] lg:w-[500px] h-auto z-90
+  opacity-0 pointer-events-none"
+  />
+  
+  <img
+  id="Caminos03"
+  src={Lucia3.src}
+  alt="Lucia_03"
+  class="absolute bottom-[-170%] left-[13%] w-[500px] md:w-[600px] lg:w-[500px] h-auto z-90
+  opacity-0 pointer-events-none"
+  />
+
+  <div class="absolute inset-0 flex items-center justify-center z-20 pointer-events-none">
+
+    <div
+    id="seconds"
+    class="flex flex-col items-start px-5 md:px-15 text-left text-white opacity-0 max-w-4xl
+    mx-auto w-full gap-6"
+    >
+    <h1 class="text-2xl md:text-6xl font-black tracking-tighter text-amber-100 uppercase">
+      Pase lo que pase, puedes <br />
+      contar conmigo.
+
+    </h1>
+    <br />
+
+    <p class="text-2xl md:text-3xl font-extrabold leading-tight text-[#DCCDDB]">
+      Otro dìa en el <br />
+      paraiso ¿eh?
+      </p>
+
+      <p class="ml-auto text-left text-xl md:text-2xl leading-relaxed text-zinc-100 font-medium
+      max-w-2xl">
+    Conocer a Lucia podrìa ser <br />
+    lo mejor o lo peor que le <br />
+    haya pasado. Jason tiene <br />
+    claro como le gustaria que <br />
+    acabara la historia, pero ahora <br />
+    mismo es dificil saberlo.
+
+    </p>
+  </div>
+  </div>
+  <div class="absolute inset-0 flex items-center justify-center z-20 pointer-events-none">
+
+    <div
+    id="Lucia0"
+    class="flex flex-col items-start px-5 md:px-5 text-left text-white opacity-0
+    max-w-4xl mx-auto w-full gap-6"
+    >
+    <h1 class="text-2xl md:text-6xl font-black tracking-tighter text-amber-100 uppercase ml-100">
+      LUCIA CAMINOS
+    </h1>
+    <br />
+
+    <p class="text-2xl md:text-4xl font-extrabold leading-tight text-[#DCCDDB] ml-120">
+      El padre de <br />
+      Lucia le enseñò <br />
+      a pelear en <br />
+      cuanto aprendiò <br />
+      a caminar.
+    </p>
+
+    <p class="ml auto text-right text-xl md:text-2xl leading-relaxed text-zinc-300 font-medium
+    max-w-2xl">
+    La vida no a dejado de <br />
+    golpearla desde entonces. <br />
+    Luchar por su familia la llevo a la <br />
+    penitenciarìa de Leonida, de la <br />
+    que solo la suerte la saco. Lucia <br />
+    ha aprendido la leccion: de ahora <br />
+    en adelante, solo decisiones <br />
+    inteligentes.
+
+  
+  </p>
+
+  </div>
+</Layout>
+
+<style>
+#logo-mask {
+  background: white;
+  mask-image: url("/logo-stack.svg");
+  mask-position: center 25%;
+  mask-repeat: no-repeat;
+  mask-size: clamp(5000vh, 3500%, 0vh);
+}
+
+.text-gradient-rockstar {
+  background: linear-gradient(to bottom, #FF2D7D 10%, /*Rosa vibrante*/
+  #FFB382 90% /* Naranja melocoton*/
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  filter:none;
+  filter:drop-shadow(0 0 10px rgba(255, 45, 125, 0.3));
+
+}
+h2{
+  color:#fff;
+
+}
+h2{
+  color: #DCCDDB;
+}
+
+#DCCDDB
+
+
+
+</style>
+
+<script>
+import { gsap } from "gsap"
+import { ScrollTrigger } from "gsap/ScrollTrigger"
+
+gsap.registerPlugin(ScrollTrigger)
+const video= document.querySelector("#hero-video")as HTMLVideoElement;
+
+
+const tl =gsap.timeline({
+  ease:"power2.out",
+  scrollTrigger:{
+    scrub: 3,
+  },
+})
+
+tl
+  .to("#hero-key", { duration:1, scale:1 })
+  .to("#hero-key-logo", { opacity:0 }, "<")
+  .to("#hero-footer", { opacity:0 }, "<")
+  .to("#hero-play-button", { opacity: 0 }, "<")
+  .to("#logo-mask", { maskSize: "clamp(20vh,25%,30vh)",}, 0.10)
+  .to("#hero-key", { opacity:0, duration: 0.3,}, 0.4)
+  .to("#gta-logo-purple",{opacity:1, sacle:1.1, duration:1}, 0.6)
+  .to("#logo-mask", {opacity:0, duration:0.2}, 0.6)
+  .to("#ps5-logo",{opacity:1, scale: 1.1, duration:1}, 0.6)
+  .to("#xbox-logo",{opacity:1, scale:1.1, duration:1}, 0.6)
+  .to("#coming-text",{opacity:1, duration:1}, 0.6)
+
+  tl.to(["#gta-logo-purple", "#ps5-logo", "#xbox-logo", "#coming-text"],{opacity:0,y:-50,duration:1},2)
+  tl.to("#history-slide",{opacity:1,y:-30, duration:1,},2)
+  tl.to("#history-slide",{opacity:0, duration:1.1},4)
+
+  tl.to("#video",{
+    opacity:1,
+    duration:0.5,
+    onStart:() =>{
+    video.pause();
+    video.currentTime =2.2;
+    }
+  },4)
+
+  tl.to (video,{
+    currentTime:3.2,
+    duration:4,
+    ease:"none",
+
+  },4)
+
+  tl.fromTo(
+    ["#page-jason","#Duval01","#Duval02"],
+    {y:"110vh", opacity:1},
+    {y:"0vh", opacity:1, ease:"none", duration:15},4
+  );
+
+  tl.to(
+    ["#page-jason","#Duval01","#Duval02"],
+    {y: "-200vh", opacity:0, ease:"none", duration:13}
+  );
+
+  tl.to(video,{
+    opacity:1,
+    duration:0.5,
+    onStart:() =>{
+      video.pause();
+      video.currentTime =3.5;
+    }
+  });
+
+  tl.to(video,{
+    currentTime:4.4,
+    ease: "none",
+    duration:2
+  });
+  tl.fromTo(
+    ["#seconds","#Duval03","#Duval04","#Duval05"],
+    {y:"110vh", opacity:1},
+    {y:"0vh", opacity:1, ease:"none",duration:25},25 
+  );
+  tl.to (
+    ["#seconds","#Duval03","#Duval04","#Duval05"],
+    {y:"-250vh", opacity:0, ease:"none",duration:25} 
+  );
+  tl.to(video,{
+    opacity:1,
+    duration: 0.5,
+    onStart: () =>{
+    video.pause();
+    video.currentTime= 4.5;
+    }   
+  });
+  tl.to(video, {
+    currentTime:6.5,
+    ease: "none",
+    duration:2
+  });
+
+  tl.fromTo(
+    ["#Lucia0","#Caminos01","#Caminos02","#Caminos03"],
+    {y:"110vh", opacity:1},
+    {y:"0vh", opacity:1, ease:"none", duration:15},80 
+  );
+
+ tl.to(
+    ["#Lucia0","#Caminos01","#Caminos02","#Caminos03"],
+    {y:"-200vh", opacity:0, ease:"none", duration:15} 
+  );
+  tl.to(video,{
+    opacity: 1,
+    duration: 1,
+    onStart: () =>{
+      video.pause();
+      video.currentTime = 0;
+    }
+  });
+   tl.to(video,{
+    currentTime: 1.4,
+    ease:"none",
+    duration:2
+  });
+
+  tl.to(video, {
+    opacity:0,
+    duration:5
+  },6);
+
+  tl.to(video, {
+    opacity:0,
+    duration:5
+  },35);
+
+  tl.to(video, {
+    opacity: 0,
+    duration: 5
+  },85);
+
+</script>
+
